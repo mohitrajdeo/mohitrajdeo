@@ -1,7 +1,7 @@
 <div align="center">
 
 # Mohit Raj Deo
-### **Principal Systems Architect & Creator of NEPHIS**
+### **Founding Systems Engineer | Low-Latency Runtimes & Kernel Virtualization**
 **Judge0-compatible grading backend • Real databases • Isolated labs for coding education**
 
 <p align="center">
@@ -16,7 +16,6 @@
   <a href="https://dev.to/mohitrajdeo"><img src="https://img.shields.io/badge/Dev.to-mohitrajdeo-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to" /></a>
   <a href="mailto:mohit@mohitrajdeo.in"><img src="https://img.shields.io/badge/Email-mohit@mohitrajdeo.in-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Patent_Published-%23202511089783-f59e0b?style=flat-square&logo=google-scholar&logoColor=white" alt="Patent" />
-  <img src="https://img.shields.io/badge/LPU_B.Tech_CSE-CGPA_9.09-10b981?style=flat-square" alt="CGPA" />
 </p>
 
 ---
@@ -36,8 +35,7 @@ numbers: [eschaton.theeducode.com/proof](https://eschaton.theeducode.com/proof).
 
 * 🌐 **Portfolio:** [mohitrajdeo.in](https://mohitrajdeo.in)
 * ⚡ **Platform:** [nephis.theeducode.com](https://nephis.theeducode.com)
-* 🏢 **Role:** Principal Systems Architect & Creator of NEPHIS at TheEduCode
-* 🎓 **Academics:** B.Tech CSE, Lovely Professional University (CGPA 9.09)
+* 🏢 **Role:** Founding Systems Engineer & Creator of NEPHIS at TheEduCode
 * 🏛️ **Patent:** Application No. **202511089783** — AI-Powered Real-Time System Monitoring and Optimization Platform
 
 ---
