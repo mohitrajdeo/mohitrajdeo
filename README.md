@@ -93,6 +93,18 @@ queue decoupling. Serves as the production reference for the grading API.
 
 ---
 
+## 📦 Public Proof Repositories & Systems
+
+| Repository / System | Focus | Link / Verified Scope |
+|---|---|---|
+| **Nephis MCP Server** | 47-tool MCP server (`npx -y nephis-mcp-server`) for microVMs & DB branching | [mohitrajdeo/nephis-mcp-server](https://github.com/mohitrajdeo/nephis-mcp-server) |
+| **Nephis Benchmark Harness** | Reproducible N=1..30 kernel-probed compute & DB branch harnesses | [mohitrajdeo/nephis-benchmark-harness](https://github.com/mohitrajdeo/nephis-benchmark-harness) |
+| **Judge0 Production AWS** | Auto-scaling Judge0 cluster with JDBC runtime layers & Redis queue | [mohitrajdeo/judge0-production-aws](https://github.com/mohitrajdeo/judge0-production-aws) |
+| **COURSE / AI Pipelines** | 4-provider LLM factory, 0ms AST syntax gate, 442 tests, QLoRA/GraphRAG tooling | Verified pipeline & evaluation suites |
+| **Sentinel (Brain20)** | Closed-loop self-healing reliability engine & fault-injection harness | 10/10 fault scenarios, 36 tests (project-level) |
+
+---
+
 ## 🛠️ Technical arsenal
 
 | Area | Stack |
