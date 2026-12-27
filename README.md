@@ -87,7 +87,7 @@ patent disclosure are research observations under the tested workload, not
 hosted-service guarantees.
 
 **Judge0 Production AWS edition** —
-[mohitrajdeo/judge0-production-aws](https://github.com/mohitrajdeo/judge0-production-aws):
+[nephis-runtime/judge0-production-aws](https://github.com/nephis-runtime/judge0-production-aws):
 custom runtime images with JDBC connectors, EC2 Auto Scaling workers and Redis
 queue decoupling. Serves as the production reference for the grading API.
 
@@ -97,11 +97,20 @@ queue decoupling. Serves as the production reference for the grading API.
 
 | Repository / System | Focus | Link / Verified Scope |
 |---|---|---|
-| **Nephis MCP Server** | 47-tool MCP server (`npx -y nephis-mcp-server`) for microVMs & DB branching | [mohitrajdeo/nephis-mcp-server](https://github.com/mohitrajdeo/nephis-mcp-server) |
-| **Nephis Benchmark Harness** | Reproducible N=1..30 kernel-probed compute & DB branch harnesses | [mohitrajdeo/nephis-benchmark-harness](https://github.com/mohitrajdeo/nephis-benchmark-harness) |
-| **Judge0 Production AWS** | Auto-scaling Judge0 cluster with JDBC runtime layers & Redis queue | [mohitrajdeo/judge0-production-aws](https://github.com/mohitrajdeo/judge0-production-aws) |
+| **Nephis MCP Server** | 95 enabled MCP tools (`npx -y nephis-mcp-server`) for microVMs & DB branching; unverified capabilities gated fail-closed | [nephis-runtime/nephis-mcp-server](https://github.com/nephis-runtime/nephis-mcp-server) |
+| **Nephis Benchmark Harness** | Reproducible N=1..30 kernel-probed compute & DB branch harnesses | [nephis-runtime/nephis-benchmark-harness](https://github.com/nephis-runtime/nephis-benchmark-harness) |
+| **Judge0 Production AWS** | Auto-scaling Judge0 cluster with JDBC runtime layers & Redis queue | [nephis-runtime/judge0-production-aws](https://github.com/nephis-runtime/judge0-production-aws) |
 | **COURSE / AI Pipelines** | 4-provider LLM factory, 0ms AST syntax gate, 442 tests, QLoRA/GraphRAG tooling | Verified pipeline & evaluation suites |
 | **Sentinel (Brain20)** | Closed-loop self-healing reliability engine & fault-injection harness | 10/10 fault scenarios, 36 tests (project-level) |
+
+---
+
+## 🌍 Open Source (DevOps / Cloud / DB / Networking / Systems)
+
+* **150+ Pull Requests** & verified bug reports across production infrastructure repos (live count on GitHub)
+* **Merged:** [pgvector/pgvector#1108](https://github.com/pgvector/pgvector/pull/1108) (Alpine/musl JIT crash fix)
+* **Recent verified PRs:** [grafana/tempo#8715](https://github.com/grafana/tempo/pull/8715) · [grafana/alloy#8090](https://github.com/grafana/alloy/pull/8090) · [lxml/lxml#688](https://github.com/lxml/lxml/pull/688) · [lxml/lxml#689](https://github.com/lxml/lxml/pull/689)
+* **Recent verified bug reports:** `curl/curl` · `haproxy/haproxy` · `earthly/earthly` · `jmoiron/sqlx` · `dtolnay/thiserror` · `biomejs/biome` · `sxyazi/yazi` · `vitest-dev/vitest`
 
 ---
 
