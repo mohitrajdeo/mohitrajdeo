@@ -1,14 +1,14 @@
 <div align="center">
 
 # Mohit Raj Deo
-### **Founding Systems Engineer | Low-Latency Runtimes & Kernel Virtualization**
-**Judge0-compatible grading backend • Real databases • Isolated labs for coding education**
+### **Systems & Infrastructure Engineer | Creator of NEPHIS**
+**Linux · PostgreSQL · Docker · AWS · Judge0-compatible code execution**
 
 <p align="center">
-  <a href="https://mohitrajdeo.in"><img src="https://img.shields.io/badge/🌐_Portfolio-mohitrajdeo.in-00f0ff?style=for-the-badge&logoColor=black" alt="Portfolio" /></a>
-  <a href="https://nephis.theeducode.com"><img src="https://img.shields.io/badge/⚡_NEPHIS-nephis.theeducode.com-3b82f6?style=for-the-badge&logoColor=white" alt="NEPHIS" /></a>
-  <a href="https://eschaton.theeducode.com/proof"><img src="https://img.shields.io/badge/✅_Live_Evidence-10%2F10_selfcheck-10b981?style=for-the-badge&logoColor=white" alt="Proof" /></a>
-  <a href="https://eschaton.theeducode.com/trial"><img src="https://img.shields.io/badge/🔑_Scoped_Trial_Key-500_CR-f59e0b?style=for-the-badge&logoColor=white" alt="Trial key" /></a>
+  <a href="https://www.mohitrajdeo.in"><img src="https://img.shields.io/badge/Portfolio-mohitrajdeo.in-00f0ff?style=for-the-badge&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://nephis.theeducode.com"><img src="https://img.shields.io/badge/NEPHIS-nephis.theeducode.com-3b82f6?style=for-the-badge&logoColor=white" alt="NEPHIS" /></a>
+  <a href="https://eschaton.theeducode.com/proof"><img src="https://img.shields.io/badge/Live_Evidence-10%2F10_selfcheck-10b981?style=for-the-badge&logoColor=white" alt="Proof" /></a>
+  <a href="https://eschaton.theeducode.com/trial"><img src="https://img.shields.io/badge/Scoped_Trial-500_CR-f59e0b?style=for-the-badge&logoColor=white" alt="Trial key" /></a>
 </p>
 
 <p align="center">
@@ -22,44 +22,69 @@
 
 </div>
 
-## 📌 Executive Summary
+## Overview
 
-I build the backend that runs coding labs. **NEPHIS** is a self-hostable execution
-substrate: a Judge0-compatible grading API, real databases, and isolated
-full-stack labs. Existing Judge0 clients change one URL and keep their frontend
+I build and operate backend execution infrastructure — grading APIs, databases,
+and isolated lab environments. **NEPHIS** is a self-hostable execution substrate
+with a Judge0-compatible `/v1/submissions` API, real databases, and isolated
+full-stack labs. Existing Judge0 clients swap one URL and keep their frontend
 and scoring logic.
 
-I publish raw evidence instead of speedup numbers. The current live selfcheck is
-**10/10 green** on real public endpoints, with the caveats written next to the
-numbers: [eschaton.theeducode.com/proof](https://eschaton.theeducode.com/proof).
+I publish raw evidence instead of speedup multipliers. The current live
+selfcheck is **10/10** on real public endpoints, with caveats written next to
+the results: [eschaton.theeducode.com/proof](https://eschaton.theeducode.com/proof).
 
-* 🌐 **Portfolio:** [mohitrajdeo.in](https://mohitrajdeo.in)
-* ⚡ **Platform:** [nephis.theeducode.com](https://nephis.theeducode.com)
-* 🏢 **Role:** Founding Systems Engineer & Creator of NEPHIS at TheEduCode
-* 🏛️ **Patent:** Application No. **202511089783** — AI-Powered Real-Time System Monitoring and Optimization Platform
-
----
-
-## ⚡ The Three Engines
-
-### Eschaton — grading
-Judge0-compatible `/v1/submissions` API. Verified C, C++, Java, Python and
-JavaScript execution, Valgrind/ASan suites, preflight verdicts and per-test-case
-results. Judge0-shaped responses with real stdout and status codes.
-→ [quickstart](https://eschaton.theeducode.com/docs) · [proof](https://eschaton.theeducode.com/proof)
-
-### Thanaton — isolated labs
-Firecracker-based microVM control plane. Per-student Linux environments with a
-live preview and attached database. **Design-partner preview**, not a generally
-available hosted tier.
-
-### Mnemon-DB — database branches
-PostgreSQL 16 with XFS reflink branching and WAL workflows. Diagnostic datasets
-are clearly labelled **sample data**; fresh dedicated datasets are a paid option.
+* **Portfolio:** [www.mohitrajdeo.in](https://www.mohitrajdeo.in)
+* **Platform:** [nephis.theeducode.com](https://nephis.theeducode.com)
+* **Role:** Systems Engineer & Creator of NEPHIS at TheEduCode (`EDUNIKETAN PRIVATE LIMITED`)
+* **Education:** B.Tech CSE, Lovely Professional University (Punjab)
+* **Patent:** Indian Patent Office Application No. **202511089783** (*AI-Powered Real-Time System Monitoring and Optimization Platform*, published Oct 2025)
 
 ---
 
-## ✅ What is verified
+## Core Architecture (NEPHIS)
+
+| Engine | Role | Status / Evidence |
+|---|---|---|
+| **Eschaton** | Judge0-compatible `/v1/submissions` grading API (C, C++, Java, Python, JS; Valgrind/ASan suites; preflight & batch verdicts) | Live — [docs](https://eschaton.theeducode.com/docs) · [proof](https://eschaton.theeducode.com/proof) |
+| **Thanaton** | Firecracker microVM control plane for per-student isolated Linux environments with live preview and attached DB | **Design-partner preview** (not GA) |
+| **Mnemon-DB** | PostgreSQL 16 with XFS reflink branching and WAL workflows | Diagnostic datasets labelled **sample data**; dedicated datasets paid |
+
+**On numbers:** latency and throughput depend on workload and infrastructure.
+No fixed figure is published as a hosted-service claim. Older VM experiments are
+historical records of those controlled setups, not hosted-tier guarantees.
+Measure on your own workload and request raw p50/p95.
+
+---
+
+## Public Repositories
+
+| Repository | Stack | Scope |
+|---|---|---|
+| [nephis-runtime/judge0-production-aws](https://github.com/nephis-runtime/judge0-production-aws) | AWS EC2, Docker, Redis, PostgreSQL, Ruby, Python, Shell | Production reference for Judge0-compatible grading with JDBC/SQL sandboxes & auto-scaling workers |
+| [nephis-runtime/nephis-benchmark-harness](https://github.com/nephis-runtime/nephis-benchmark-harness) | Python, Apache 2.0 | Reproducible benchmark suite comparing Eschaton vs. official Judge0 CE |
+| [nephis-runtime/nephis-mcp-server](https://github.com/nephis-runtime/nephis-mcp-server) | Python, MCP | MCP server & SDKs (`95` enabled tools; unverified capabilities gated fail-closed) |
+| [mohitrajdeo/tomato-live](https://github.com/mohitrajdeo/tomato-live) | TypeScript, Fastify, PostgreSQL, Redis, Caddy, Docker | Real-time dispatch backend with SSE tracking, HMAC payment verification & compose setup |
+| [mohitrajdeo/algions-cloud-ecommerce-platform](https://github.com/mohitrajdeo/algions-cloud-ecommerce-platform) | Docker, Nginx, GitHub Actions, Node.js | Containerized cloud deployment & CI/CD pipeline with technical report |
+| [mohitrajdeo/saga-engine](https://github.com/mohitrajdeo/saga-engine) | Python | 5-tier cognitive memory + 7-stage multi-agent orchestration engine |
+
+---
+
+## Open Source Contributions
+
+### Merged
+* **[pgvector/pgvector#1108](https://github.com/pgvector/pgvector/pull/1108)** — Guard `target_clones` with `__GLIBC__` instead of `__gnu_linux__` (fixes Alpine/musl build/JIT crash; merged Dec 2026)
+* **[argoproj/argo-cd#31981](https://github.com/argoproj/argo-cd/pull/31981)** — Add accessible names to notification subscription buttons in Argo CD UI (merged Dec 2026)
+
+### Open (under review)
+* [grafana/tempo#8715](https://github.com/grafana/tempo/pull/8715) · [grafana/alloy#8090](https://github.com/grafana/alloy/pull/8090) · [lxml/lxml#688](https://github.com/lxml/lxml/pull/688) · [lxml/lxml#689](https://github.com/lxml/lxml/pull/689)
+
+### Reported bugs
+* Filed reproducible issues across `curl/curl`, `haproxy/haproxy`, `earthly/earthly`, `jmoiron/sqlx`, `dtolnay/thiserror`, `biomejs/biome`, `sxyazi/yazi`, and `vitest-dev/vitest`
+
+---
+
+## Verified Capabilities
 
 | Capability | Evidence |
 |---|---|
@@ -70,69 +95,32 @@ are clearly labelled **sample data**; fresh dedicated datasets are a paid option
 | Databases | PG16, MySQL, MongoDB, Redis, SQLite, Qdrant |
 | Full 10-question selfcheck | 10/10 with caveats — [proof](https://eschaton.theeducode.com/proof) |
 
-**On numbers:** latency and throughput depend on workload and infrastructure.
-No fixed figure is published as a hosted-service claim. Older local-server
-experiments were measured on a VM under controlled conditions and remain valid
-records of that work; they are not claims about the current hosted tier. Measure
-on your own workload and request raw p50/p95.
+---
+
+## Patent
+
+**Patent #202511089783** — *AI-Powered Real-Time System Monitoring and Optimization Platform* (Indian Patent Office, published Oct 2025). OS-level telemetry with Isolation Forest for anomaly detection and KNN for workload classification. Figures in the disclosure are research observations under the tested workload, not hosted-service guarantees.
 
 ---
 
-## 🏛️ Patent & systems research
+## Technical Stack
 
-**Patent #202511089783** — AI-Powered Real-Time System Monitoring and Optimization
-Platform (Indian Patent Office, published). OS-level telemetry with Isolation
-Forest for anomaly detection and KNN for workload classification. Figures in the
-patent disclosure are research observations under the tested workload, not
-hosted-service guarantees.
-
-**Judge0 Production AWS edition** —
-[nephis-runtime/judge0-production-aws](https://github.com/nephis-runtime/judge0-production-aws):
-custom runtime images with JDBC connectors, EC2 Auto Scaling workers and Redis
-queue decoupling. Serves as the production reference for the grading API.
-
----
-
-## 📦 Public Proof Repositories & Systems
-
-| Repository / System | Focus | Link / Verified Scope |
-|---|---|---|
-| **Nephis MCP Server** | 95 enabled MCP tools (`npx -y nephis-mcp-server`) for microVMs & DB branching; unverified capabilities gated fail-closed | [nephis-runtime/nephis-mcp-server](https://github.com/nephis-runtime/nephis-mcp-server) |
-| **Nephis Benchmark Harness** | Reproducible N=1..30 kernel-probed compute & DB branch harnesses | [nephis-runtime/nephis-benchmark-harness](https://github.com/nephis-runtime/nephis-benchmark-harness) |
-| **Judge0 Production AWS** | Auto-scaling Judge0 cluster with JDBC runtime layers & Redis queue | [nephis-runtime/judge0-production-aws](https://github.com/nephis-runtime/judge0-production-aws) |
-| **COURSE / AI Pipelines** | 4-provider LLM factory, 0ms AST syntax gate, 442 tests, QLoRA/GraphRAG tooling | Verified pipeline & evaluation suites |
-| **Sentinel (Brain20)** | Closed-loop self-healing reliability engine & fault-injection harness | 10/10 fault scenarios, 36 tests (project-level) |
-
----
-
-## 🌍 Open Source (DevOps / Cloud / DB / Networking / Systems)
-
-* **150+ Pull Requests** & verified bug reports across production infrastructure repos (live count on GitHub)
-* **Merged:** [pgvector/pgvector#1108](https://github.com/pgvector/pgvector/pull/1108) (Alpine/musl JIT crash fix)
-* **Recent verified PRs:** [grafana/tempo#8715](https://github.com/grafana/tempo/pull/8715) · [grafana/alloy#8090](https://github.com/grafana/alloy/pull/8090) · [lxml/lxml#688](https://github.com/lxml/lxml/pull/688) · [lxml/lxml#689](https://github.com/lxml/lxml/pull/689)
-* **Recent verified bug reports:** `curl/curl` · `haproxy/haproxy` · `earthly/earthly` · `jmoiron/sqlx` · `dtolnay/thiserror` · `biomejs/biome` · `sxyazi/yazi` · `vitest-dev/vitest`
-
----
-
-## 🛠️ Technical arsenal
-
-| Area | Stack |
+| Area | Tools |
 |---|---|
-| Execution & runtimes | Go, Linux KVM, Firecracker, Docker, cgroups v2, eBPF |
-| Core languages | Go, Rust, C/C++, Python, TypeScript, SQL, Bash |
-| Storage & databases | PostgreSQL 16, XFS CoW reflink, pgvector, Redis, Parquet/Arrow |
-| Cloud & delivery | AWS EC2, Auto Scaling, Redis, GitHub Actions CI/CD |
-| AI & agent tooling | Model Context Protocol, complexity profiling, Isolation Forest, KNN |
+| Runtimes & isolation | Linux, Docker, Firecracker / KVM, cgroups v2, eBPF |
+| Languages | Go, Python, C/C++, Rust, TypeScript, SQL, Bash |
+| Databases & storage | PostgreSQL 16, XFS CoW reflink, pgvector, Redis, SQLite, MongoDB, Qdrant |
+| Cloud & ops | AWS EC2, Auto Scaling, Nginx, Caddy, GitHub Actions CI/CD |
+| Observability & tooling | Valgrind, ASan, Model Context Protocol (MCP), Isolation Forest, KNN |
 
 ---
 
-## 🤝 Connect & inquiries
+## Connect
 
-For pilots, integrations or a scoped trial key:
-[mohit@mohitrajdeo.in](mailto:mohit@mohitrajdeo.in)
+For infrastructure / systems engineering roles, pilots, or a scoped trial key: **[mohit@mohitrajdeo.in](mailto:mohit@mohitrajdeo.in)**
 
 <p align="left">
-  <a href="https://mohitrajdeo.in" target="_blank"><img src="https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://www.mohitrajdeo.in" target="_blank"><img src="https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio" /></a>
   <a href="https://nephis.theeducode.com" target="_blank"><img src="https://img.shields.io/badge/NEPHIS-3B82F6?style=for-the-badge&logoColor=white" alt="NEPHIS" /></a>
   <a href="https://eschaton.theeducode.com/proof" target="_blank"><img src="https://img.shields.io/badge/Proof-10B981?style=for-the-badge&logoColor=white" alt="Proof" /></a>
   <a href="https://eschaton.theeducode.com/trial" target="_blank"><img src="https://img.shields.io/badge/Trial_Key-F59E0B?style=for-the-badge&logoColor=white" alt="Trial key" /></a>
@@ -141,5 +129,5 @@ For pilots, integrations or a scoped trial key:
 </p>
 
 <div align="center">
-  <sub>Mohit Raj Deo · Creator of NEPHIS · Published patent 202511089783</sub>
+  <sub>Mohit Raj Deo · Systems & Infrastructure Engineer · Creator of NEPHIS · Patent #202511089783</sub>
 </div>
