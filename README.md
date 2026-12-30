@@ -64,8 +64,6 @@ Measure on your own workload and request raw p50/p95.
 | [nephis-runtime/judge0-production-aws](https://github.com/nephis-runtime/judge0-production-aws) | AWS EC2, Docker, Redis, PostgreSQL, Ruby, Python, Shell | Production reference for Judge0-compatible grading with JDBC/SQL sandboxes & auto-scaling workers |
 | [nephis-runtime/nephis-benchmark-harness](https://github.com/nephis-runtime/nephis-benchmark-harness) | Python, Apache 2.0 | Reproducible benchmark suite comparing Eschaton vs. official Judge0 CE |
 | [nephis-runtime/nephis-mcp-server](https://github.com/nephis-runtime/nephis-mcp-server) | Python, MCP | MCP server & SDKs (`95` enabled tools; unverified capabilities gated fail-closed) |
-| [mohitrajdeo/tomato-live](https://github.com/mohitrajdeo/tomato-live) | TypeScript, Fastify, PostgreSQL, Redis, Caddy, Docker | Real-time dispatch backend with SSE tracking, HMAC payment verification & compose setup |
-| [mohitrajdeo/algions-cloud-ecommerce-platform](https://github.com/mohitrajdeo/algions-cloud-ecommerce-platform) | Docker, Nginx, GitHub Actions, Node.js | Containerized cloud deployment & CI/CD pipeline with technical report |
 | [mohitrajdeo/saga-engine](https://github.com/mohitrajdeo/saga-engine) | Python | 5-tier cognitive memory + 7-stage multi-agent orchestration engine |
 
 ---
