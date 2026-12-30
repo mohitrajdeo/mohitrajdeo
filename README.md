@@ -47,8 +47,8 @@ the results: [eschaton.theeducode.com/proof](https://eschaton.theeducode.com/pro
 | Engine | Role | Status / Evidence |
 |---|---|---|
 | **Eschaton** | Judge0-compatible `/v1/submissions` grading API (C, C++, Java, Python, JS; Valgrind/ASan suites; preflight & batch verdicts) | Live — [docs](https://eschaton.theeducode.com/docs) · [proof](https://eschaton.theeducode.com/proof) |
-| **Thanaton** | Firecracker microVM control plane for per-student isolated Linux environments with live preview and attached DB | **Design-partner preview** (not GA) |
-| **Mnemon-DB** | PostgreSQL 16 with XFS reflink branching and WAL workflows | Diagnostic datasets labelled **sample data**; dedicated datasets paid |
+| **Thanaton** | Isolated sandbox control plane for per-student coding environments with live preview and attached DB (`execution_mode: "sandbox"`) | **Design-partner preview** (not GA) |
+| **Mnemon-DB** | PostgreSQL 16 branching and SQL workflows for isolated student labs | Diagnostic datasets labelled **sample data**; dedicated datasets paid |
 
 **On numbers:** latency and throughput depend on workload and infrastructure.
 No fixed figure is published as a hosted-service claim. Older VM experiments are
@@ -107,9 +107,9 @@ Measure on your own workload and request raw p50/p95.
 
 | Area | Tools |
 |---|---|
-| Runtimes & isolation | Linux, Docker, Firecracker / KVM, cgroups v2, eBPF |
-| Languages | Go, Python, C/C++, Rust, TypeScript, SQL, Bash |
-| Databases & storage | PostgreSQL 16, XFS CoW reflink, pgvector, Redis, SQLite, MongoDB, Qdrant |
+| Runtimes & isolation | Linux, Docker |
+| Languages | Go, Python, C/C++, TypeScript, SQL, Bash |
+| Databases & storage | PostgreSQL 16, pgvector, Redis, SQLite, MongoDB, Qdrant |
 | Cloud & ops | AWS EC2, Auto Scaling, Nginx, Caddy, GitHub Actions CI/CD |
 | Observability & tooling | Valgrind, ASan, Model Context Protocol (MCP), Isolation Forest, KNN |
 
