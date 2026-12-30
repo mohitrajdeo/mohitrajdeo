@@ -2,7 +2,7 @@
 
 # Mohit Raj Deo
 ### **Systems & Infrastructure Engineer | Creator of NEPHIS**
-**Linux · PostgreSQL · Docker · AWS · Judge0-compatible code execution**
+**Linux · PostgreSQL · Docker · AWS · Full-Stack Coding Backend**
 
 <p align="center">
   <a href="https://www.mohitrajdeo.in"><img src="https://img.shields.io/badge/Portfolio-mohitrajdeo.in-00f0ff?style=for-the-badge&logoColor=black" alt="Portfolio" /></a>
